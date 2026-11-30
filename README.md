@@ -5,6 +5,10 @@ SAP SuccessFactors EC configuration debt scanner. Analyse metadata, detect confi
 ![mcp](https://img.shields.io/badge/MCP-Server-7B61FF)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 
+[**Explore the configuration dashboard**](https://sahirvhora.github.io/sf-config-debt-radar/)
+
+[![SF Config Debt Radar assessment dashboard](dashboard-preview.png)](https://sahirvhora.github.io/sf-config-debt-radar/)
+
 ## What It Does
 
 - Pulls OData `$metadata` with Basic Auth or OAuth2
