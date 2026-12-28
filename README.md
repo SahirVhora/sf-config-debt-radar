@@ -1,5 +1,7 @@
 # SF Config Debt Radar
 
+[Open the published app](https://sahirvhora.github.io/sf-config-debt-radar/)
+
 SAP SuccessFactors EC configuration debt scanner. Analyse metadata, detect config debt, score risk - from your terminal, browser, or any MCP-compatible AI agent.
 
 ![mcp](https://img.shields.io/badge/MCP-Server-7B61FF)
