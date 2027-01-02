@@ -23,7 +23,7 @@ dependencies = [
   "pyyaml>=6.0",
   "httpx>=0.27.0",
   "defusedxml>=0.7.1",
-  "sapsf-shared @ git+https://github.com/SahirVhora/sapsf-shared.git@da247058792dd30cfed282fd2001b7aaa5a34ff2",
+  "sapsf-shared @ git+https://github.com/SahirVhora/sapsf-shared.git@0cacbba08eb91bb07f081e0ea139f006628feeeb",
 ]
 
 [project.urls]
